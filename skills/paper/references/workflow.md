@@ -61,7 +61,7 @@ Build rules:
 - Status card at the top: draft date, headline scale facts, submission plan when agreed.
 - Abstract as labelled blocks (Problem, Key Challenges, Proposed Approach, Evaluation, Main Results) until prose is warranted.
 - Appendix A (Materials and Sources) and a reconciliation section from the first publish. In the artifact the reconciliation section is visible to reviewers; it never reaches the external PDF (`structure.md`, Reconciliation Register).
-- Load the `artifact-design` and `artifact-diagramming` skills, and an artifact skill if one is installed, before writing HTML. Inline hand-authored SVG for flowcharts; theme through CSS tokens for light and dark; no external chart libraries needed.
+- Load the `artifact-design` and `artifact-diagramming` skills, and the results-page skill, before writing HTML. Inline hand-authored SVG for flowcharts; theme through CSS tokens for light and dark; no external chart libraries needed.
 - No em-dashes in HTML either, neither the entity form nor the U+2014 character. Run `scripts/check_style.sh` on the file before publishing.
 
 File and publish rules:
