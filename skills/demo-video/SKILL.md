@@ -23,7 +23,7 @@ This skill picks the route, owns the storyboard and the evidence rules, and hand
 - A product demo, walkthrough or launch clip for a customer, partner, funder or internal audience.
 - An explainer of a method or architecture (animated diagrams, step-by-step flows).
 - A recorded backup for a live demo.
-- Not for: slide decks (`/deck`), static pages (`/artifact`).
+- Not for: slide decks, static pages (use the results-page skill).
 
 ## Inputs
 

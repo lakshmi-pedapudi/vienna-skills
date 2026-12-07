@@ -22,7 +22,7 @@ A workflow for writing and reviewing empirical applied-ML papers, from scattered
 - Any review, proofread, citation check or number reconciliation.
 - Preparing or fixing an arXiv or conference submission.
 
-**When not to use:** slide decks, briefs or stakeholder emails (use a deck or artifact skill, if installed; `references/submission.md`, External Standalone Artifacts, covers consistency with the paper). Dataset publishing on its own (only the link section of `references/submission.md` applies).
+**When not to use:** slide decks, briefs or stakeholder emails (use the results-page skill for pages; `references/submission.md`, External Standalone Artifacts, covers consistency with the paper). Dataset publishing on its own (only the link section of `references/submission.md` applies).
 
 ## Inputs
 
